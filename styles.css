@@ -29,6 +29,7 @@ body{
   font-feature-settings:"tnum" 0;
   letter-spacing:-.01em;
   line-height:1.4;
+  -webkit-tap-highlight-color:transparent;
 }
 button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
 ul{list-style:none;margin:0;padding:0}
@@ -40,7 +41,7 @@ img{display:block;max-width:100%}
   margin:0 auto;
   min-height:100dvh;
   background:var(--cream);
-  padding:0 16px calc(104px + env(safe-area-inset-bottom));
+  padding:0 16px calc(122px + env(safe-area-inset-bottom));
   position:relative;
   overflow-x:hidden;
 }
